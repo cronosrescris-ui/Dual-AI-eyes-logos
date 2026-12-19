@@ -7,14 +7,13 @@
 
 ## Descriere completă
 
-Prezentare interactivă HTML a conceptului Dual AI Eyes din constelația Logos Dual: două pagini (`index.html`, `index_1.html`), fără dependențe de instalat. Conținutul existent este păstrat integral, fără ștergeri.
+Dual AI Eyes din constelația Logos Dual: motor de coerență determinist în Python (`duall_resonance_engine.py`, `dual_eyes_core_v2.py`), cu teste (`test_dual_eyes.py`) și pagini de prezentare. Detaliile complete sunt în `README.md`. Conținutul existent este păstrat integral, fără ștergeri.
 
 ## Rulare
 
-Deschideți `index.html` într-un browser sau serviți folderul local:
-
 ```bash
-python3 -m http.server 8000
+python3 dual_eyes_core_v2.py
+python3 test_dual_eyes.py
 ```
 
 ## Verificare
